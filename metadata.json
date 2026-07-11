@@ -1,0 +1,6 @@
+{
+  "name": "Sphere AI Voice Assistant",
+  "description": "An elegant Y2K glassmorphism light-themed AI voice assistant similar to Gemini, capable of executing browser commands and speaking back dynamically.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
