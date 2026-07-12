@@ -20,6 +20,7 @@ export interface VoiceAssistantSettings {
 
 export interface ApiResponse {
   speech: string;
-  action: 'open_url' | 'none';
+  action: 'open_url' | 'search_and_open' | 'none';
   url: string;
+  query?: string;
 }
